@@ -1,5 +1,5 @@
 CalcGcd. Java tutorials. Console Application. Simple Input/Output. Algorithms. 
-A console application in the C++ programming language. 
+A console application in the Java programming language. 
 The program does the following:
   1. Prompts the user for two integers whose greatest common divisor needs to be found.
   2. Compares each to zero. If at least one of them is zero, the program displays a message stating that the numbers must not be zero-valued and terminates.
