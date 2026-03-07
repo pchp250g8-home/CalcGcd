@@ -11,7 +11,6 @@ The program does the following:
   5. The entered numbers and their greatest common divisor are displayed on the screen.
 Developed in the Apache NetBeans integrated environment (in the Microsoft Visual Studio Code editor).
 
-
 CalcGcd. Занятия по Java. Консольное приложение. Простой Ввод/вывод. Алгоритмы.
 Консольное приложение написанное на языке программирования Java. 
 Программа делает следующее:
